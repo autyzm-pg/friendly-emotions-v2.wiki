@@ -1,0 +1,6 @@
+In the [Figma](https://www.figma.com/file/dPAW3QylUgoGXI4vaEKKO9/Friendly_applications_27_09_22_masters?node-id=342%3A70726&t=mTiJSh9HfI0BZrjh-0) you will find all the information about the new versions of the Friendly Applications Settings.
+
+As you can see in the image below, this is one of the many flow occurring in the application.
+![image](https://user-images.githubusercontent.com/66181887/210896288-0c241acf-be96-4135-9656-ef3546063306.png)
+
+The [milestones section](https://github.com/autyzm-pg/friendly-emotions-v2/milestones) lists all the flows from [Figma](https://www.figma.com/file/dPAW3QylUgoGXI4vaEKKO9/Friendly_applications_27_09_22_masters?node-id=342%3A70726&t=mTiJSh9HfI0BZrjh-0). For example, the flow from the picture above in [Figma](https://www.figma.com/file/dPAW3QylUgoGXI4vaEKKO9/Friendly_applications_27_09_22_masters?node-id=342%3A70726&t=mTiJSh9HfI0BZrjh-0) is called "Starting board" on GitHub, you will find a [milestones section](https://github.com/autyzm-pg/friendly-emotions-v2/milestones) with the same name. Inside it you will find specific issues which are the correspondents of the next screens within a flow. Its name is assigned to the first screen of a given flow in the [Figma](https://www.figma.com/file/dPAW3QylUgoGXI4vaEKKO9/Friendly_applications_27_09_22_masters?node-id=342%3A70726&t=mTiJSh9HfI0BZrjh-0).
